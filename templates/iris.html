@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Iris Flower Classification model</h1>
+    <form action='/predict' method="POST">
+        <div>
+            <div>
+                <label for="first_name"><b>SepalLengthCm</b></label>
+                <br>
+                <input id="first_name" name='SepalLengthCm' type="text" required>
+            </div>
+            <div>
+
+                <label for="last_name"><b>SepalWidthCm </b></label>
+                <br>
+                <input id="last_name" name="SepalWidthCm" type="text" required>
+
+            </div>
+
+            <div>
+                <label for="_name"><b>PetalLengthCm</b></label>
+                <br>
+                <input id="_name" name="PetalLengthCm" type="text" required>
+
+            </div>
+            <div>
+                <label for="__name"><b>PetalWidthCm</b></label>
+                <br>
+                <input id="__name" name="PetalWidthCm" type="text" required>
+
+            </div>
+
+        </div>
+
+        <div>
+            <button type="submit">Predict Probability</button>
+        </div>
+    </form>
+    <br>
+    <h4><b>{{pred}}</b></h4>
+    <br>
+</body>
+
+</html>
